@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document AI in practice: turning financial ledger scans into usable data – Monzer Tarig Abdalla</title>
+<meta name="description" content="Monzer Tarig Abdalla on building an OCR-to-PDF system for financial ledger reports with Gemini vision and Flask.">
+<meta name="author" content="Monzer Tarig Abdalla">
+<link rel="canonical" href="https://moonr5.github.io/Monzer_Tarig-pro/articles/document-ai-ledger-ocr.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Document AI in practice: turning financial ledger scans into usable data – Monzer Tarig Abdalla">
+<meta property="og:description" content="Monzer Tarig Abdalla on building an OCR-to-PDF system for financial ledger reports with Gemini vision and Flask.">
+<meta property="og:image" content="https://moonr5.github.io/Monzer_Tarig-pro/monzer-tarig.png">
+<meta property="og:url" content="https://moonr5.github.io/Monzer_Tarig-pro/articles/document-ai-ledger-ocr.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../articles/article.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Document AI in practice: turning financial ledger scans into usable data", "description": "Monzer Tarig Abdalla on building an OCR-to-PDF system for financial ledger reports with Gemini vision and Flask.", "datePublished": "2026-12-16", "url": "https://moonr5.github.io/Monzer_Tarig-pro/articles/document-ai-ledger-ocr.html", "image": "https://moonr5.github.io/Monzer_Tarig-pro/monzer-tarig.png", "author": {"@type": "Person", "name": "Monzer Tarig Abdalla", "url": "https://moonr5.github.io/Monzer_Tarig-pro/"}}</script>
+</head>
+<body>
+<nav><div class="wrap"><a class="name" href="../">Monzer Tarig Abdalla</a><a href="../about">About</a><a href="../cv/">Experience</a><a href="../articles/">Writing</a><a href="../contact">Contact</a></div></nav>
+<main class="wrap"><article><h1>Document AI in practice: turning financial ledger scans into usable data</h1><p class="meta">By <a href="../cv/">Monzer Tarig Abdalla</a> · 2026-12-16</p>
+<p>Many businesses still run on paper. Financial ledgers are printed, signed, scanned and stored as images, which means the numbers inside them are locked away. I built an OCR-to-PDF system for financial ledger reports using Gemini vision and Flask, along with a suite of 10 OCR tools, to unlock that data.</p>
+<h2>Why ledgers are hard</h2>
+<p>Ledgers are dense tables: dates, descriptions, debits, credits and running balances. Traditional OCR reads characters but often loses the structure, so columns get mixed up and a debit becomes a credit. In finance, that's worse than no data at all.</p>
+<h2>The approach</h2>
+<ul><li><strong>Vision models for structure.</strong> Gemini vision reads the page as a layout, not just text, which keeps rows and columns together.</li><li><strong>A simple web service.</strong> A Flask application handles upload, processing and output, so non-technical staff can use it.</li><li><strong>Clean, searchable PDFs as output.</strong> Teams keep the format they trust, but now it is searchable and its data can be extracted.</li><li><strong>Specialised tools.</strong> Instead of one tool for everything, a suite of 10 focused OCR tools handles different document types and steps.</li></ul>
+<h2>Lessons</h2>
+<p><strong>Accuracy beats coverage.</strong> It's better to process fewer document types correctly than many types badly.</p>
+<p><strong>Keep a human in the loop for money.</strong> AI speeds up extraction; people still confirm the totals.</p>
+<p><strong>Fit into existing workflows.</strong> The best document AI is the one staff barely notice, because it slots into what they already do.</p>
+<p>Document AI is one of the most practical uses of AI in enterprise operations today, and it connects directly to my ERP work: once the data is digital, it can flow into accounting and reporting automatically.</p>
+<hr><p class="meta"><strong>About the author.</strong> Monzer Tarig Abdalla is a technology delivery leader based in BSD City, Indonesia: Lead AI Engineer at Jasa AI, Strategic Project Manager at Stratcon Agara Global, and founder of DALAMA and Meridian Advisory Partners. <a href="../cv/">Full experience</a> · <a href="https://www.linkedin.com/in/monzer-tarig-abdalla/">LinkedIn</a>.</p></article></main>
+<footer><div class="wrap">© 2026 Monzer Tarig Abdalla · <a href="../">Portfolio</a> · <a href="../cv/">Experience</a> · <a href="../articles/">All articles</a> · <a href="https://www.linkedin.com/in/monzer-tarig-abdalla/">LinkedIn</a></div></footer>
+</body>
+</html>

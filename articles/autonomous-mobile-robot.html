@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What building an autonomous mobile robot taught me about engineering – Monzer Tarig Abdalla</title>
+<meta name="description" content="Monzer Tarig Abdalla on building an autonomous mobile robot with a robotic arm at Swiss German University, using LiDAR and ROS 2.">
+<meta name="author" content="Monzer Tarig Abdalla">
+<link rel="canonical" href="https://moonr5.github.io/Monzer_Tarig-pro/articles/autonomous-mobile-robot.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What building an autonomous mobile robot taught me about engineering – Monzer Tarig Abdalla">
+<meta property="og:description" content="Monzer Tarig Abdalla on building an autonomous mobile robot with a robotic arm at Swiss German University, using LiDAR and ROS 2.">
+<meta property="og:image" content="https://moonr5.github.io/Monzer_Tarig-pro/monzer-tarig.png">
+<meta property="og:url" content="https://moonr5.github.io/Monzer_Tarig-pro/articles/autonomous-mobile-robot.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../articles/article.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What building an autonomous mobile robot taught me about engineering", "description": "Monzer Tarig Abdalla on building an autonomous mobile robot with a robotic arm at Swiss German University, using LiDAR and ROS 2.", "datePublished": "2026-12-16", "url": "https://moonr5.github.io/Monzer_Tarig-pro/articles/autonomous-mobile-robot.html", "image": "https://moonr5.github.io/Monzer_Tarig-pro/monzer-tarig.png", "author": {"@type": "Person", "name": "Monzer Tarig Abdalla", "url": "https://moonr5.github.io/Monzer_Tarig-pro/"}}</script>
+</head>
+<body>
+<nav><div class="wrap"><a class="name" href="../">Monzer Tarig Abdalla</a><a href="../about">About</a><a href="../cv/">Experience</a><a href="../articles/">Writing</a><a href="../contact">Contact</a></div></nav>
+<main class="wrap"><article><h1>What building an autonomous mobile robot taught me about engineering</h1><p class="meta">By <a href="../cv/">Monzer Tarig Abdalla</a> · 2026-12-16</p>
+<p>One of the most valuable projects in my Mechatronics Engineering studies at Swiss German University was an autonomous mobile robot (AMR) with a robotic arm, built in the university's Hybrid and Electric Vehicles lab.</p>
+<h2>The system</h2>
+<p>The robot uses LiDAR for perception, builds a map of its environment and navigates around obstacles. We used ROS 2 (Jazzy) and visualised laser scans and mapping in RViz. On top of the mobile base, a robotic arm handles picking and placing items.</p>
+<h2>The results</h2>
+<p>In testing, the robot achieved <strong>100% delivery success</strong> and <strong>89% placement accuracy</strong>. Delivery was reliable; precise placement was harder, and that gap taught me the most.</p>
+<h2>Why placement is harder than delivery</h2>
+<p>Getting from A to B is a navigation problem that ROS 2 and LiDAR handle well. Putting an object in exactly the right spot combines small errors: where the robot thinks it stopped, how the arm is calibrated, how the gripper holds the item. Each error is small; together they matter.</p>
+<h2>Lessons I still use</h2>
+<p><strong>Measure the right thing.</strong> "It works" is not a result. Separating delivery success from placement accuracy showed exactly where to improve.</p>
+<p><strong>Systems fail at the boundaries.</strong> Navigation worked, the arm worked; the hard part was the hand-off between them. The same is true in enterprise software, where most problems live between systems.</p>
+<p><strong>Wiring and power are engineering too.</strong> A lot of time went into onboard compute, power and sensor wiring. Neat, documented hardware saves days of debugging.</p>
+<p>Alongside the AMR, I built an IoT predictive-maintenance monitor with a Siemens IoT2040 and Node-RED, and a PID wall-following robot with Modbus logging. Together they gave me a feel for closed-loop control that I now apply to automation in business systems.</p>
+<hr><p class="meta"><strong>About the author.</strong> Monzer Tarig Abdalla is a technology delivery leader based in BSD City, Indonesia: Lead AI Engineer at Jasa AI, Strategic Project Manager at Stratcon Agara Global, and founder of DALAMA and Meridian Advisory Partners. <a href="../cv/">Full experience</a> · <a href="https://www.linkedin.com/in/monzer-tarig-abdalla/">LinkedIn</a>.</p></article></main>
+<footer><div class="wrap">© 2026 Monzer Tarig Abdalla · <a href="../">Portfolio</a> · <a href="../cv/">Experience</a> · <a href="../articles/">All articles</a> · <a href="https://www.linkedin.com/in/monzer-tarig-abdalla/">LinkedIn</a></div></footer>
+</body>
+</html>
