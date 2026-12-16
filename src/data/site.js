@@ -1,7 +1,7 @@
 /** Official identity, navigation, and about copy. */
 export const profile = {
   name: "Monzer Tarig",
-  legalName: "Monzer Tarig Abdullah",
+  legalName: "Monzer Tarig Abdalla",
   firstName: "Monzer",
   pronouns: "He/Him",
   role: "Lead AI Engineer and Strategic Project Manager — mechatronics, industrial IoT.",
@@ -46,7 +46,7 @@ export const siteIndex = [
 export const overview = {
   heading: "About.",
   paragraphs: [
-    "Monzer Tarig Abdullah is a Sudanese mechatronics engineer based in Jakarta. He is completing a Bachelor of Engineering in Mechatronics, Robotics and Automation at Swiss German University.",
+    "Monzer Tarig Abdalla is a Sudanese mechatronics engineer based in Jakarta. He is completing a Bachelor of Engineering in Mechatronics, Robotics and Automation at Swiss German University.",
     "He is Lead AI Engineer at Jasa AI, where he designs AI systems for enterprise operations. He is also Strategic Project Manager at PT Stratcon Agara Global.",
     "Earlier work includes manufacturing engineering at Siemens Indonesia, and production and administration roles at Al-Abrism in Sudan.",
   ],
