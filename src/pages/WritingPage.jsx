@@ -11,8 +11,17 @@ export default function WritingPage() {
         <SectionHeading
           kicker="Writing"
           title="Notes on delivering enterprise AI."
-          subtitle="Lessons from ERP, AI agents, cloud deployment and data protection in Indonesia."
+          subtitle="Lessons from ERP, AI agents, cloud deployment, IoT, robotics and data protection in Indonesia."
         />
+        <p className="mt-6 text-[15px] text-mist">
+          <a className="text-snow underline" href={`${import.meta.env.BASE_URL}cv/`}>
+            Full experience and CV
+          </a>
+          {" · "}
+          <a className="text-snow underline" href={`${import.meta.env.BASE_URL}articles/`}>
+            All articles
+          </a>
+        </p>
         <ol className="mt-10 grid gap-px overflow-hidden rounded-3xl bg-line md:mt-14">
           {articles.map((article) => (
             <li key={article.slug} className="bg-white">

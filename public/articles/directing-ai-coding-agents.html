@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping a multi-tenant SaaS by directing AI coding agents – Monzer Tarig Abdalla</title>
+<meta name="description" content="Monzer Tarig Abdalla on delivering Fleet Track, a fleet-tracking SaaS, by directing AI coding agents and deploying with Docker Compose.">
+<meta name="author" content="Monzer Tarig Abdalla">
+<link rel="canonical" href="https://moonr5.github.io/Monzer_Tarig-pro/articles/directing-ai-coding-agents.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Shipping a multi-tenant SaaS by directing AI coding agents – Monzer Tarig Abdalla">
+<meta property="og:description" content="Monzer Tarig Abdalla on delivering Fleet Track, a fleet-tracking SaaS, by directing AI coding agents and deploying with Docker Compose.">
+<meta property="og:image" content="https://moonr5.github.io/Monzer_Tarig-pro/monzer-tarig.png">
+<meta property="og:url" content="https://moonr5.github.io/Monzer_Tarig-pro/articles/directing-ai-coding-agents.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../articles/article.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Shipping a multi-tenant SaaS by directing AI coding agents", "description": "Monzer Tarig Abdalla on delivering Fleet Track, a fleet-tracking SaaS, by directing AI coding agents and deploying with Docker Compose.", "datePublished": "2026-12-16", "url": "https://moonr5.github.io/Monzer_Tarig-pro/articles/directing-ai-coding-agents.html", "image": "https://moonr5.github.io/Monzer_Tarig-pro/monzer-tarig.png", "author": {"@type": "Person", "name": "Monzer Tarig Abdalla", "url": "https://moonr5.github.io/Monzer_Tarig-pro/"}}</script>
+</head>
+<body>
+<nav><div class="wrap"><a class="name" href="../">Monzer Tarig Abdalla</a><a href="../about">About</a><a href="../cv/">Experience</a><a href="../articles/">Writing</a><a href="../contact">Contact</a></div></nav>
+<main class="wrap"><article><h1>Shipping a multi-tenant SaaS by directing AI coding agents</h1><p class="meta">By <a href="../cv/">Monzer Tarig Abdalla</a> · 2026-12-16</p>
+<p>Fleet Track is a multi-tenant fleet-tracking SaaS built for commercial client deployment. I delivered it by directing AI coding agents rather than writing every line myself, and deployed it with Docker Compose. Here is what that way of working looks like in practice.</p>
+<h2>Start with one metric</h2>
+<p>Before any code, I defined the single value metric the client cares about: <strong>detention and idle time per stop</strong>. Every feature had to help measure or reduce it. AI agents are fast, and without a clear target they will happily build things nobody needs.</p>
+<h2>The developer becomes the director</h2>
+<p>Directing agents is closer to leading a team than to typing code. The work shifts to:</p>
+<ul><li><strong>Writing clear specifications</strong>: what the feature does, for whom, and how we'll know it works.</li><li><strong>Owning the architecture</strong>: tenancy, data model and boundaries. Agents follow structure well; they don't invent good structure on their own.</li><li><strong>Reviewing everything</strong>: reading diffs, running the app, testing edge cases.</li></ul>
+<h2>Multi-tenant from day one</h2>
+<p>Each client company sees only its own vehicles and data. Designing tenancy in from the start is much easier than adding it later, and it is one of the decisions I would never leave to an agent.</p>
+<h2>Deployment is part of the product</h2>
+<p>Docker Compose packages the whole system, so it runs the same way on a laptop and on a server. This experience is one reason I'm building DALAMA, an AI-first deployment platform: if agents make building ten times faster, deployment has to keep up.</p>
+<h2>What I'd tell other leaders</h2>
+<p>AI coding agents don't remove the need for engineering judgment. They raise its value. The people who will ship the most are those who can define the problem, own the architecture, and review work quickly and honestly.</p>
+<hr><p class="meta"><strong>About the author.</strong> Monzer Tarig Abdalla is a technology delivery leader based in BSD City, Indonesia: Lead AI Engineer at Jasa AI, Strategic Project Manager at Stratcon Agara Global, and founder of DALAMA and Meridian Advisory Partners. <a href="../cv/">Full experience</a> · <a href="https://www.linkedin.com/in/monzer-tarig-abdalla/">LinkedIn</a>.</p></article></main>
+<footer><div class="wrap">© 2026 Monzer Tarig Abdalla · <a href="../">Portfolio</a> · <a href="../cv/">Experience</a> · <a href="../articles/">All articles</a> · <a href="https://www.linkedin.com/in/monzer-tarig-abdalla/">LinkedIn</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why AI agents in your ERP need a control API, not admin access – Monzer Tarig Abdalla</title>
+<meta name="description" content="Monzer Tarig Abdalla explains how to give AI agents safe, auditable access to enterprise systems through a dedicated control API.">
+<meta name="author" content="Monzer Tarig Abdalla">
+<link rel="canonical" href="https://moonr5.github.io/Monzer_Tarig-pro/articles/ai-agents-need-control-api.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why AI agents in your ERP need a control API, not admin access – Monzer Tarig Abdalla">
+<meta property="og:description" content="Monzer Tarig Abdalla explains how to give AI agents safe, auditable access to enterprise systems through a dedicated control API.">
+<meta property="og:image" content="https://moonr5.github.io/Monzer_Tarig-pro/monzer-tarig.png">
+<meta property="og:url" content="https://moonr5.github.io/Monzer_Tarig-pro/articles/ai-agents-need-control-api.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../articles/article.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why AI agents in your ERP need a control API, not admin access", "description": "Monzer Tarig Abdalla explains how to give AI agents safe, auditable access to enterprise systems through a dedicated control API.", "datePublished": "2026-12-16", "url": "https://moonr5.github.io/Monzer_Tarig-pro/articles/ai-agents-need-control-api.html", "image": "https://moonr5.github.io/Monzer_Tarig-pro/monzer-tarig.png", "author": {"@type": "Person", "name": "Monzer Tarig Abdalla", "url": "https://moonr5.github.io/Monzer_Tarig-pro/"}}</script>
+</head>
+<body>
+<nav><div class="wrap"><a class="name" href="../">Monzer Tarig Abdalla</a><a href="../about">About</a><a href="../cv/">Experience</a><a href="../articles/">Writing</a><a href="../contact">Contact</a></div></nav>
+<main class="wrap"><article><h1>Why AI agents in your ERP need a control API, not admin access</h1><p class="meta">By <a href="../cv/">Monzer Tarig Abdalla</a> · 2026-12-16</p>
+<p>The fastest way to connect an AI agent to an ERP is to give it an admin account. It's also the fastest way to lose control of your business data. When we re-architected JasaAI into an industry-agnostic ERP platform, we built an <strong>AI agent control API</strong> instead.</p>
+<h2>What a control API does</h2>
+<p>A control API is a defined set of actions an agent is allowed to take inside the system, with the same rules a human user follows. Instead of "the agent can do anything," it becomes "the agent can draft a purchase order, check stock, or prepare a payroll run, and each action is logged."</p>
+<h2>Four principles</h2>
+<p><strong>1. Least privilege.</strong> Each agent gets only the actions it needs. A document-reading agent doesn't need to approve payments.</p>
+<p><strong>2. Propose, then act.</strong> For sensitive steps, agents prepare the work and a person approves it. Over time, low-risk steps can be fully automated.</p>
+<p><strong>3. Everything is auditable.</strong> Every action records which agent did what, when, and why. When something goes wrong, you can trace it.</p>
+<p><strong>4. Business rules live in the platform.</strong> Tax rules, approval limits and tenant boundaries are enforced by the ERP, not by the agent's prompt. A clever prompt can't bypass them.</p>
+<h2>Why it matters</h2>
+<p>Companies hesitate to adopt AI agents because they fear losing control. A control API answers that fear with structure: agents become another kind of user, with roles, limits and a paper trail.</p>
+<p>It also makes the platform flexible. Combined with a workflow automation engine, new agents can be added for new industries without rewriting the core. That's how a construction-specific ERP became a platform that can serve clients beyond a single vertical.</p>
+<hr><p class="meta"><strong>About the author.</strong> Monzer Tarig Abdalla is a technology delivery leader based in BSD City, Indonesia: Lead AI Engineer at Jasa AI, Strategic Project Manager at Stratcon Agara Global, and founder of DALAMA and Meridian Advisory Partners. <a href="../cv/">Full experience</a> · <a href="https://www.linkedin.com/in/monzer-tarig-abdalla/">LinkedIn</a>.</p></article></main>
+<footer><div class="wrap">© 2026 Monzer Tarig Abdalla · <a href="../">Portfolio</a> · <a href="../cv/">Experience</a> · <a href="../articles/">All articles</a> · <a href="https://www.linkedin.com/in/monzer-tarig-abdalla/">LinkedIn</a></div></footer>
+</body>
+</html>
