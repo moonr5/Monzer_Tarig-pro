@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moonr5.github.io/Monzer_Tarig-pro/sitemap.xml

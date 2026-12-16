@@ -14,7 +14,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/monzer-tarig-abdalla/",
   researchgate: "https://www.researchgate.net/profile/Monzer-Abdalla-2",
   github: "",
-  image: "/monzer-tarig.png?v=4",
+  image: "monzer-tarig.png?v=4",
 };
 
 export const navLinks = [
@@ -23,6 +23,7 @@ export const navLinks = [
   { path: "/systems", label: "Systems" },
   { path: "/practice", label: "Practice" },
   { path: "/experience", label: "Experience" },
+  { path: "/writing", label: "Writing" },
   { path: "/contact", label: "Contact" },
 ];
 
@@ -38,6 +39,7 @@ export const siteIndex = [
   { path: "/systems", label: "Systems", copy: "Enterprise software, industrial AI, and live platforms." },
   { path: "/practice", label: "Practice", copy: "Robotics, autonomy, embedded systems, and the wider practice." },
   { path: "/experience", label: "Experience", copy: "Professional history, education, and credentials." },
+  { path: "/writing", label: "Writing", copy: "Articles on enterprise AI, ERP, cloud deployment and data protection." },
   { path: "/contact", label: "Contact", copy: "Mandates, partnerships, and introductions." },
 ];
 

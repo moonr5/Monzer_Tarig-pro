@@ -5,7 +5,7 @@ export const experience = [
     role: "Strategic Project Manager",
     company: "PT Stratcon Agara Global (SAG)",
     dates: "May 2026 — Present · Tangerang",
-    logo: "/logos/sag.svg",
+    logo: "logos/sag.svg",
     bullets: [
       "Identify strategic business opportunities, new markets, and partnership routes across technology, infrastructure, and international trade.",
       "Support large-scale project development — including AI data-center, energy, maritime, and blue-economy initiatives — from research through investor and stakeholder conversations.",
@@ -17,7 +17,7 @@ export const experience = [
     role: "Lead AI Engineer",
     company: "Jasa AI",
     dates: "February 2026 — Present · Tangerang, Banten",
-    logo: "/logos/jasaai.png",
+    logo: "logos/jasaai.png",
     bullets: [
       "Design and lead AI systems that automate operations and integrate intelligent agents across ERP, CRM, accounting, sales, and manufacturing platforms.",
       "Own architecture, technical strategy, and implementation so solutions remain scalable and compatible with existing enterprise infrastructure.",
@@ -29,12 +29,12 @@ export const experience = [
     role: "Manufacturing Engineer",
     company: "PT Siemens Indonesia — Pulomas Factory",
     dates: "November 2023 — January 2024 · Jakarta",
-    logo: "/logos/siemens.svg",
+    logo: "logos/siemens.svg",
     href: "/work/siemens-pulomas",
     images: [
-      { src: "/siemens/monzer-branding.png", caption: "Siemens branding wall, Pulomas." },
-      { src: "/siemens/monzer-office.png", caption: "Workstation overlooking the factory floor." },
-      { src: "/siemens/monzer-lobby.png", caption: "Pulomas lobby." },
+      { src: "siemens/monzer-branding.png", caption: "Siemens branding wall, Pulomas." },
+      { src: "siemens/monzer-office.png", caption: "Workstation overlooking the factory floor." },
+      { src: "siemens/monzer-lobby.png", caption: "Pulomas lobby." },
     ],
     bullets: [
       "Worked on the Pulomas sheet-metal line — TruBend 3100 and TruPunch 5000 — including a proposed in-machine deburr for sharp edges and a note on the 18-tool nesting limit.",
@@ -48,11 +48,11 @@ export const experience = [
     role: "Trainee",
     company: "Politeknik Industri ATMI",
     dates: "July 2023 — August 2023 · Bekasi, West Java",
-    logo: "/logos/atmi.png",
+    logo: "logos/atmi.png",
     images: [
-      { src: "/atmi/lathe.jpg", caption: "Precision turning at Politeknik Industri ATMI, Cikarang." },
-      { src: "/atmi/cad-lab.jpg", caption: "CAD lab — 3D modelling and CNC simulation." },
-      { src: "/atmi/certificate.png", caption: "ATMI industrial trainee certificate, 2023." },
+      { src: "atmi/lathe.jpg", caption: "Precision turning at Politeknik Industri ATMI, Cikarang." },
+      { src: "atmi/cad-lab.jpg", caption: "CAD lab — 3D modelling and CNC simulation." },
+      { src: "atmi/certificate.png", caption: "ATMI industrial trainee certificate, 2023." },
     ],
     bullets: [
       "Operated milling machines and lathes for precision fabrication, benchwork, assembly, and reverse engineering.",
@@ -64,7 +64,7 @@ export const experience = [
     role: "SAP Technical Consulting",
     company: "SAP · Virtual Experience Program",
     dates: "March 2023 — May 2023",
-    logo: "/logos/sap.svg",
+    logo: "logos/sap.svg",
     bullets: [
       "Completed the SAP Technical Consulting virtual experience covering enterprise software, consulting practice, and client-facing technical work.",
     ],

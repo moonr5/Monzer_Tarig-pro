@@ -5,7 +5,7 @@ export const platforms = [
     name: "Aileph",
     domain: "aileph.ai",
     href: "https://aileph.ai/",
-    image: "/platforms/aileph.png",
+    image: "platforms/aileph.png",
     note: "AI business operating system",
   },
   {
@@ -13,7 +13,7 @@ export const platforms = [
     name: "Jasa AI",
     domain: "jasaai.io",
     href: "https://jasaai.io/",
-    image: "/platforms/jasaai.png",
+    image: "platforms/jasaai.png",
     note: "Enterprise AI consultation",
   },
   {
@@ -21,7 +21,7 @@ export const platforms = [
     name: "Aileph CRM",
     domain: "crm-app.aileph.ai",
     href: "https://crm-app.aileph.ai/",
-    image: "/platforms/crm.png",
+    image: "platforms/crm.png",
     note: "Sales and pipeline platform",
   },
   {
@@ -29,7 +29,7 @@ export const platforms = [
     name: "Aileph HR",
     domain: "hrm.aileph.ai",
     href: "https://hrm.aileph.ai/",
-    image: "/platforms/hrm.png",
+    image: "platforms/hrm.png",
     note: "People, payroll, attendance",
   },
   {
@@ -37,8 +37,8 @@ export const platforms = [
     name: "Zilligo",
     domain: "task-man-zilligo",
     href: "https://task-man-zilligo.monzertarig342.workers.dev/login?next=%2F",
-    image: "/platforms/zilligo-app.jpg",
-    video: "/platforms/zilligo-app.mp4",
+    image: "platforms/zilligo-app.jpg",
+    video: "platforms/zilligo-app.mp4",
     note: "Team task management",
   },
   {
@@ -46,7 +46,7 @@ export const platforms = [
     name: "Alresalah",
     domain: "alresalah.id",
     href: "https://alresalah.id/",
-    image: "/platforms/alresalah.png",
+    image: "platforms/alresalah.png",
     note: "Islamic book commerce",
   },
   {
@@ -54,7 +54,7 @@ export const platforms = [
     name: "SwepCode",
     domain: "swepcode.com",
     href: "https://swepcode.com/",
-    image: "/platforms/swepcode.png",
+    image: "platforms/swepcode.png",
     note: "Digital studio",
   },
   {
@@ -62,7 +62,7 @@ export const platforms = [
     name: "Sultan Alarab Global",
     domain: "sultanarabglobal.com",
     href: "https://sultanarabglobal.com/",
-    image: "/platforms/sultanarab.png",
+    image: "platforms/sultanarab.png",
     note: "Food and agricultural export",
   },
   {
@@ -70,7 +70,7 @@ export const platforms = [
     name: "Agara Global Maritim",
     domain: "agmaritim.com",
     href: "https://agmaritim.com/",
-    image: "/platforms/agmaritim.png",
+    image: "platforms/agmaritim.png",
     note: "Maritime services",
   },
 ];

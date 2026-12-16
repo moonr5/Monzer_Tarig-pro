@@ -6,7 +6,7 @@ export const certificates = [
     issuer: "Siemens",
     date: "November 2025",
     href: "https://www.linkedin.com/in/monzer-tarig-abdalla/",
-    logo: "/logos/siemens.svg",
+    logo: "logos/siemens.svg",
   },
   {
     id: "polimi",
@@ -14,7 +14,7 @@ export const certificates = [
     issuer: "Politecnico di Milano · Coursera",
     date: "August 2025",
     href: "https://www.linkedin.com/posts/monzer-tarig-abdalla-ahmed-0a8667278_politecnicodimilano-coursera-metaverse-activity-7359164235144134658-L4O-",
-    logo: "/logos/polimi.svg",
+    logo: "logos/polimi.svg",
   },
   {
     id: "linux",
@@ -22,7 +22,7 @@ export const certificates = [
     issuer: "Illinois Tech",
     date: "August 2025",
     href: "https://www.linkedin.com/posts/monzer-tarig-abdalla-ahmed-0a8667278_linux-illinoistech-techskills-activity-7359163333977006080-OcL7",
-    logo: "/logos/illinoistech.png",
+    logo: "logos/illinoistech.png",
   },
   {
     id: "siemens-cloud",
@@ -30,7 +30,7 @@ export const certificates = [
     issuer: "Siemens Cloud Academy",
     date: "November 2024",
     href: "https://www.linkedin.com/posts/monzer-tarig-abdalla-ahmed-0a8667278_happy-to-share-that-ive-completed-the-cloud-activity-7264487403774443522-Qygl",
-    logo: "/logos/siemens.svg",
+    logo: "logos/siemens.svg",
   },
   {
     id: "agile",
@@ -38,7 +38,7 @@ export const certificates = [
     issuer: "LinkedIn Learning",
     date: "June 2024",
     href: "https://linkedin.com/learning/certificates/0d4161c651543e02d0d2ebd8bc41e08c8a52d4c029e779dc3b4f1a93239b3903",
-    logo: "/logos/linkedin.png",
+    logo: "logos/linkedin.png",
   },
   {
     id: "linkedin-pm-career",
@@ -46,7 +46,7 @@ export const certificates = [
     issuer: "LinkedIn Learning",
     date: "June 2024",
     href: "https://linkedin.com/learning/certificates/f5d8f7f104303ca28f5f48fa454165150b8cfe8c66b5147ab0de17e46418d819",
-    logo: "/logos/linkedin.png",
+    logo: "logos/linkedin.png",
   },
   {
     id: "linkedin-pm-comms",
@@ -54,7 +54,7 @@ export const certificates = [
     issuer: "LinkedIn Learning",
     date: "June 2024",
     href: "https://linkedin.com/learning/certificates/0e7b4d6206e761ebd1362f43f093a8b0803918664e87437478194d2a3f9bcca5",
-    logo: "/logos/linkedin.png",
+    logo: "logos/linkedin.png",
   },
   {
     id: "github-security",
@@ -62,7 +62,7 @@ export const certificates = [
     issuer: "Microsoft Press",
     date: "June 2024",
     href: "https://www.linkedin.com/posts/monzer-tarig-0a8667278_certificate-of-completion-activity-7207000571310923777-quSd",
-    logo: "/logos/microsoft.svg",
+    logo: "logos/microsoft.svg",
   },
   {
     id: "michigan",
@@ -70,7 +70,7 @@ export const certificates = [
     issuer: "University of Michigan",
     date: "January 2024",
     href: "https://coursera.org/verify/Z6R5S2YQ3N4X",
-    logo: "/logos/michigan.svg",
+    logo: "logos/michigan.svg",
   },
   {
     id: "google-init",
@@ -78,7 +78,7 @@ export const certificates = [
     issuer: "Google",
     date: "January 2024",
     href: "https://coursera.org/account/accomplishments/records/EZFG6YLTR9ZR",
-    logo: "/logos/google.svg",
+    logo: "logos/google.svg",
   },
   {
     id: "google-pm",
@@ -86,7 +86,7 @@ export const certificates = [
     issuer: "Google",
     date: "December 2023",
     href: "https://coursera.org/account/accomplishments/records/ZDFPGBZFJQ2Y",
-    logo: "/logos/google.svg",
+    logo: "logos/google.svg",
   },
   {
     id: "ualberta",
@@ -94,7 +94,7 @@ export const certificates = [
     issuer: "University of Alberta",
     date: "December 2023",
     href: "https://coursera.org/account/accomplishments/records/GXAYJH5NWFAA",
-    logo: "/logos/ualberta.svg",
+    logo: "logos/ualberta.svg",
   },
   {
     id: "linkedin-stakeholders",
@@ -102,7 +102,7 @@ export const certificates = [
     issuer: "LinkedIn Learning",
     date: "December 2023",
     href: "https://linkedin.com/learning/certificates/d349987bfed05c581e9106025b7e2f478318bd26fb791fb8be109a908f3c18",
-    logo: "/logos/linkedin.png",
+    logo: "logos/linkedin.png",
   },
   {
     id: "sap",
@@ -110,6 +110,6 @@ export const certificates = [
     issuer: "SAP · Forage",
     date: "May 2023",
     href: "https://www.linkedin.com/in/monzer-tarig-abdalla/",
-    logo: "/logos/sap.svg",
+    logo: "logos/sap.svg",
   },
 ];

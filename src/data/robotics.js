@@ -12,9 +12,9 @@ export const robotics = [
       "Path planning, obstacle avoidance, and autonomous indoor navigation.",
     ],
     images: [
-      { src: "/practice/amr-sgu.jpg", caption: "AMR platform in the SGU HEV lab." },
-      { src: "/practice/amr-internals.jpg", caption: "Onboard compute, power, and sensor wiring." },
-      { src: "/practice/amr-ros.jpg", caption: "ROS 2 Jazzy / RViz LaserScan." },
+      { src: "practice/amr-sgu.jpg", caption: "AMR platform in the SGU HEV lab." },
+      { src: "practice/amr-internals.jpg", caption: "Onboard compute, power, and sensor wiring." },
+      { src: "practice/amr-ros.jpg", caption: "ROS 2 Jazzy / RViz LaserScan." },
     ],
   },
   {
@@ -42,8 +42,8 @@ export const robotics = [
       "Full case study on Work, including hardware, Inventor enclosure, and in-vehicle footage.",
     ],
     images: [
-      { src: "/thesis/10-obd-enclosure.jpg", caption: "Telemetry enclosure, assembled." },
-      { src: "/thesis/09-obd-vehicle.jpg", caption: "OBD-II unit on the Volvo FH16." },
+      { src: "thesis/10-obd-enclosure.jpg", caption: "Telemetry enclosure, assembled." },
+      { src: "thesis/09-obd-vehicle.jpg", caption: "OBD-II unit on the Volvo FH16." },
     ],
   },
   {
@@ -69,7 +69,7 @@ export const robotics = [
       "MES / IIoT and Industry 4.0 system integration.",
     ],
     images: [
-      { src: "/siemens/nodered-dashboard.jpg", caption: "Node-RED machine dashboard — open the Siemens case study for the full set." },
+      { src: "siemens/nodered-dashboard.jpg", caption: "Node-RED machine dashboard — open the Siemens case study for the full set." },
     ],
   },
 ];

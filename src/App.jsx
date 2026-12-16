@@ -11,6 +11,7 @@ import NotFound from "./pages/NotFound";
 import Practice from "./pages/Practice";
 import SystemsPage from "./pages/SystemsPage";
 import Work from "./pages/Work";
+import WritingPage from "./pages/WritingPage";
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
         <Route path="/experience" element={<ExperiencePage />} />
         <Route path="/education" element={<EducationPage />} />
         <Route path="/credentials" element={<CredentialsPage />} />
+        <Route path="/writing" element={<WritingPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="*" element={<NotFound />} />
       </Route>

@@ -54,9 +54,9 @@ export const systems = [
       "Natural-language assistant: ask questions such as energy efficiency and get a spoken summary.",
       "Indonesian and English UI. Separate from the Siemens Pulomas internship.",
     ],
-    image: "/systems/ziva/dashboard.jpg",
-    images: ["/systems/ziva/cover.png", "/systems/ziva/dashboard.jpg", "/systems/ziva/insights.png"],
-    video: "/systems/ziva/walkthrough.mp4",
+    image: "systems/ziva/dashboard.jpg",
+    images: ["systems/ziva/cover.png", "systems/ziva/dashboard.jpg", "systems/ziva/insights.png"],
+    video: "systems/ziva/walkthrough.mp4",
   },
   {
     id: "cctv",
@@ -90,7 +90,7 @@ export const systems = [
       "Agent groups for market intelligence, tender tracking, reporting, governance, and financial operations.",
       "Designed around perception, memory, prioritisation, planning, action, and feedback.",
     ],
-    image: "/systems/cognitive-architecture.png",
+    image: "systems/cognitive-architecture.png",
   },
   {
     id: "fleet",
@@ -123,7 +123,7 @@ export const systems = [
       "Web platforms for online commerce, product management, customer interaction, and operations.",
       "PHP product, cart, and checkout flows alongside modern TypeScript frontends.",
     ],
-    video: "/systems/commerce-build.mp4",
+    video: "systems/commerce-build.mp4",
   },
   {
     id: "workflow",
